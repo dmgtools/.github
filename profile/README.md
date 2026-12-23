@@ -1,4 +1,4 @@
-# 🧰 dmgtools
+# <img src="https://github.com/dmgtools/.github/raw/main/profile/icono.svg" alt="" width="48" height="48" align="center"> dmgtools
 
 Aplicaciones gratuitas y de código abierto.
 
