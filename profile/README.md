@@ -1,5 +1,11 @@
 # <img src="https://github.com/dmgtools/.github/raw/main/profile/icono.svg" alt="" width="48" height="48" align="center"> dmgtools
 
+> ⚠️ **Aviso: úsalos bajo tu propia responsabilidad**
+>
+> Estos proyectos se ofrecen «tal cual», sin garantías de ningún tipo. Si los clonas, los descargas o los usas, la
+> responsabilidad es solo tuya: en la medida en que lo permita la ley, el autor no responde de los daños, las pérdidas
+> de datos ni otros problemas que puedan causar.
+
 Aplicaciones gratuitas y de código abierto.
 
 | | Proyecto | Qué hace | Para | Descargar |
